@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VasoP FPrint - Download</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #000;
+      color: #FFD700;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background-color: #1c1c1c;
+      color: #FFD700;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 15px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .logo-container img {
+      max-height: 80px;
+      height: auto;
+      width: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 8px #FFD700;
+      transition: transform 0.3s ease;
+    }
+    .logo-container img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #ffee66;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.8em;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-shadow: 1px 1px 4px #FFD700;
+    }
+    p {
+      font-size: 1.1em;
+      margin: 10px 0 0 0;
+      text-shadow: 1px 1px 3px #8b7500;
+    }
+    main {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      background: #121212;
+      max-width: 750px;
+      margin: 30px auto 40px auto;
+      box-shadow: 0 0 20px #FFD700;
+      border-radius: 12px;
+    }
+    main h2 {
+      font-size: 2em;
+      margin-bottom: 30px;
+      color: #FFD700;
+      text-shadow: 0 0 10px #ffee66;
+      text-align: center;
+    }
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      width: 100%;
+      max-width: 700px;
+    }
+    .button {
+      flex: 1 1 220px;
+      background-color: #FFD700;
+      color: #000;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ffee66;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      font-size: 1.08em;
+      text-align: center;
+      display: inline-block;
+      user-select: none;
+      position: relative;
+    }
+    .button:hover,
+    .button:focus {
+      background-color: #ffee66;
+      box-shadow: 0 0 20px #fffacd;
+      color: #000;
+      outline: none;
+    }
+    .button .caption {
+      display: block;
+      font-size: 0.8em;
+      margin-top: 6px;
+      color: #5a4a00;
+      font-weight: 600;
+      text-shadow: none;
+    }
+    .button span.flag {
+      margin-left: 9px;
+      font-size: 1.2em;
+      vertical-align: middle;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      color: #FFD700;
+      padding: 18px 10px;
+      border-top: 1px solid #444;
+      background: #121212;
+      text-shadow: 1px 1px 3px #8b7500;
+      user-select: none;
+    }
+    footer a {
+      color: #ffee66;
+      text-decoration: none;
+    }
+    footer a:hover,
+    footer a:focus {
+      text-decoration: underline;
+    }
+    .auto-style1 { font-style: normal; }
+    .auto-style2 { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="fprint-icon.png" alt="VasoP FPrint" />
+    </div>
+    <h1>VasoP FPrint</h1>
+    <p>Slike za štampu u tačnoj veličini · Bilder in exakter Größe drucken · Print photos in exact size</p>
+  </header>
+
+  <main>
+    <h2>Preuzimanje / Download / Herunterladen</h2>
+    <div class="button-group">
+      <a class="button" id="dl-and" href="https://github.com/VasoVale/VasoP-FPrint/releases/latest" target="_blank" rel="noopener noreferrer">
+        ⬇ Android
+        <span class="caption" id="cap-and">Android 8+ · srpski / Deutsch · besplatno · kostenlos · free</span>
+      </a>
+      <a class="button" href="https://vaso-pavlicic.de/vasop-fprint-program.html" target="_blank" rel="noopener noreferrer">
+        ▶ Otvori program · Programm öffnen
+        <span class="caption">u pregledaču · im Browser · iPhone, PC</span>
+      </a>
+      <a class="button" href="https://vaso-pavlicic.de/vasop-fprint.html" target="_blank" rel="noopener noreferrer">
+        📖 Opis · Beschreibung
+        <span class="caption">vaso-pavlicic.de</span>
+      </a>
+      <a class="button" href="https://github.com/VasoVale/VasoP-FPrint" target="_blank" rel="noopener noreferrer">
+        GitHub
+        <span class="caption">Repository</span>
+      </a>
+    </div>
+    <p style="text-align:center;font-size:.95em;margin-top:28px">Radi bez interneta · Funktioniert ohne Internet · Works offline<br>Slike ostaju na tvom uređaju · Deine Bilder bleiben auf deinem Gerät · Your photos stay on your device</p>
+  </main>
+
+  <footer>
+    <p><a href="https://vaso-pavlicic.de" target="_blank" rel="noopener noreferrer">Vasova strana – Vaso Seite</a></p>
+    <p>&copy; 2025–2026 Vaso Pavličić · Sva prava zadržana · Alle Rechte vorbehalten</p>
+  </footer>
+  <script>
+    /* Direktni link na .apk iz najnovijeg GitHub izdanja (ako GitHub ne odgovori, dugme vodi na stranicu izdanja) */
+    fetch("https://api.github.com/repos/VasoVale/VasoP-FPrint/releases/latest").then(function (r) { return r.json(); }).then(function (rel) {
+      (rel.assets || []).forEach(function (a) {
+        var m = /-([\d.]+)\.apk$/i.exec(a.name); if (!m) return;
+        document.getElementById("dl-and").href = a.browser_download_url;
+        var c = document.getElementById("cap-and"); c.textContent = "VasoP FPrint " + m[1] + " · " + c.textContent;
+      });
+    }).catch(function () {});
+  </script>
+</body>
+</html>
